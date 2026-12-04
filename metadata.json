@@ -1,0 +1,6 @@
+{
+  "name": "Portal de Carga — Trans Services A & B",
+  "description": "Portal interno de recepción de formatos y automatización para el equipo de Desarrollo de Cooperativa de Transportes y Servicios A & B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
